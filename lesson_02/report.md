@@ -17,16 +17,16 @@
 ## Скриншоты
 
 - [Проект: название, цель и границы](screenshots/01-project.png)
-- 
+- https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/1.png
 - [Условия первой задачи](screenshots/02-task-reservation.png)
-- 
+- https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/2.png
 - [Результат: правила и два примера](screenshots/03-result.png)
-- 
+- https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/3.png
 - [Самопроверка или отзыв](screenshots/04-review.png)
-- 
+- https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/4.png
 - [Завершённая первая задача](screenshots/05-completed.png)
-- 
+- https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/5.png
 - [Условия задачи о карточке товара](screenshots/06-task-product-card.png)
-- 
+- https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/6.png
 - [Условия задачи о проверках](screenshots/07-task-checks.png)
-
+https://github.com/Edgar777730/Software-project-management-/blob/main/lesson_02/screenshots/7.png
