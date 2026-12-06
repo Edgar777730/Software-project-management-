@@ -12,14 +12,21 @@
 
 Задача 2:[ [[ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ]]](https://b24-7ohs7s.bitrix24.ru/workgroups/group/3/tasks/task/view/27/)
 
-Задача 3: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+Задача 3: [[[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]](https://b24-7ohs7s.bitrix24.ru/workgroups/group/3/tasks/task/view/29/)
 
 ## Скриншоты
 
 - [Проект: название, цель и границы](screenshots/01-project.png)
+- 
 - [Условия первой задачи](screenshots/02-task-reservation.png)
+- 
 - [Результат: правила и два примера](screenshots/03-result.png)
+- 
 - [Самопроверка или отзыв](screenshots/04-review.png)
+- 
 - [Завершённая первая задача](screenshots/05-completed.png)
+- 
 - [Условия задачи о карточке товара](screenshots/06-task-product-card.png)
+- 
 - [Условия задачи о проверках](screenshots/07-task-checks.png)
+
